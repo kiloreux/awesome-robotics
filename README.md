@@ -209,6 +209,7 @@ Atlas Robot in the DARPA Robotics Challenge Finals](https://www.cs.cmu.edu/~cga/
 * [Linorobot](https://linorobot.org/) A suite of DIY ROS compatible robots
 * [Hexapod Robot Simulator](https://github.com/mithi/hexapod) - Solve and visualize hexapod robot inverse kinematics and gaits in the web
 * [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - Implementations of various robotics algorithms in python
+* [VC Maps Humanoid Robot Database](https://vcmaps.com/robots) - Interactive scale comparison of 66 humanoid robots (22 3D models) with cited specs, plus an [open CC-BY-4.0 dataset](https://github.com/Hartmann-Capital/frontier-tech-market-maps)
 
 ### Related awesome lists ###
 * [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
