@@ -27,7 +27,7 @@ This is a list of various books, courses and other resources for robotics. It's 
 * [Robotics](https://www.edx.org/micromasters/pennx-robotics) **edx** :dollar:
 * [Columbia Robotics](https://www.edx.org/course/robotics-columbiax-csmm-103x-2) **edx** 
 * [Modern Robotics: Mechanics, Planning, and Control](https://www.coursera.org/specializations/modernrobotics?) **Coursera**
-* [Hello (Real) World with ROS – Robot Operating System](https://www.edx.org/course/hello-real-world-with-ros-robot-operating-system-2) **edx**
+* [Hello (Real) World with ROS â€“ Robot Operating System](https://www.edx.org/course/hello-real-world-with-ros-robot-operating-system-2) **edx**
 * [Advanced Robotics](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/) **UCBerkeley**
 * [Building Arduino robots and devices](https://www.coursera.org/learn/arduino) **Coursera**
 * [Introduction to The Robot Operating System (ROS2)](https://www.coursera.org/projects/ros2-intro) **Coursera**
@@ -58,6 +58,7 @@ This is a list of various books, courses and other resources for robotics. It's 
 
 
 ### Software and Libraries ###
+* [haptic-guard](https://github.com/HariMurali11/haptic-guard) - 1 kHz C++20 bilateral surgical teleoperation passivity controller (TDPA) and virtual fixture safety kernel.
 [**Gazebo**](http://gazebosim.org/)
 Robot Simulator
 
